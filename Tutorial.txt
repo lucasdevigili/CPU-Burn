@@ -1,0 +1,15 @@
+1. Baixar o Python (Versão utilizada: 3.14.6)
+	https://www.python.org/ftp/python/pymanager/python-manager-26.2.msix
+	ou pela microsoft sotore: https://apps.microsoft.com/detail/9NQ7512CXL7T?hl=neutral&gl=BR&ocid=pdpshare
+
+2. Baixar extenção no VS Code (Todos fazem parte do pacote python)
+	https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance
+	https://marketplace.visualstudio.com/items?itemName=ms-python.python
+	https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy
+	https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs
+
+3. Intalar dependências e executar projeto
+	Abrir o terminal na pasta raís (Ctrl + ') - EX: C:\Users\Usuario\Desktop\CPU Burn
+	Envie o comando: py -m pip install -r requirements.txt
+	Iniciar o programa: python main.py
+
