@@ -143,7 +143,7 @@ def clear_all():
 if __name__ == "__main__":
 
     root = tk.Tk()
-    root.title("CPU Burn - Lucas G. Devigili")
+    root.title("CPU Burn - Lucas G. Devigili e Arthur H. Damann")
     root.geometry("450x550")
     root.resizable(False, False)
 

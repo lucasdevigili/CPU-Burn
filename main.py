@@ -13,7 +13,7 @@ class CPUBurnApp(ctk.CTk):
     def __init__(self):
         super().__init__()
 
-        self.title("CPU Burn - Lucas G. Devigili")
+        self.title("CPU Burn - Lucas G. Devigili e Arthur H. Damann")
         self.geometry("1400x800")
 
         self.grid_columnconfigure(1, weight=1)
